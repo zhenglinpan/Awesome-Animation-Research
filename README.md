@@ -58,6 +58,13 @@ The repo will keep track of the latest research. Feel free to follow and star ! 
 *Sheng-Wei Zhang, Hsi-An Chen, Yan-Ting Liou, Chih-Hsuan Chen, Shih-Chen Tseng, Yu-Lun Liu*\
 [19 Oct., 2026] [arXiv, 2026]
 
+🚩【Colorization】**Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation** &nbsp; | &nbsp;
+<a href="https://doi.org/10.1109/TVCG.2026.3738401"><img src="./assets/paper.svg" alt="Paper" width="15" height="15"></a> &nbsp;
+<a href="https://madonokouki.github.io/projects/hintauc/"><img src="./assets/webpage.svg" alt="Project page" width="15" height="15"></a> &nbsp;
+<a href="https://github.com/MADONOKOUKI/DetFill-with-DHT" title="Official code"><img src="./assets/repo.svg" alt="Official code" width="15" height="15"></a> &nbsp; \
+*Koki Madono, Yuan Mingcheng, Edgar Simo-Serra*\
+[29 Sep., 2026; online publication] [TVCG, 2026]
+
 🚩【Colorization】**TopoColor: Topology-Aware Region Correspondence for Line Art Colorization** &nbsp; | &nbsp;
 <a href="https://doi.org/10.1109/TVCG.2026.3725399"><img src="./assets/paper.svg" alt="Paper" width="15" height="15"></a> &nbsp; \
 *Bin Huang, Haoran Mo, Chengying Gao*\
@@ -358,6 +365,15 @@ The repo will keep track of the latest research. Feel free to follow and star ! 
 <a id="colorization"></a>
 <details>
 <summary><strong>👉 Colorization</strong></summary>
+
+<a id="paper-hintauc"></a>
+
+**Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation** &nbsp; | &nbsp;
+<a href="https://doi.org/10.1109/TVCG.2026.3738401"><img src="./assets/paper.svg" alt="Paper" width="15" height="15"></a> &nbsp;
+<a href="https://madonokouki.github.io/projects/hintauc/"><img src="./assets/webpage.svg" alt="Project page" width="15" height="15"></a> &nbsp;
+<a href="https://github.com/MADONOKOUKI/DetFill-with-DHT" title="Official code"><img src="./assets/repo.svg" alt="Official code" width="15" height="15"></a> &nbsp; \
+*Koki Madono, Yuan Mingcheng, Edgar Simo-Serra*\
+[29 Sep., 2026; online publication] [TVCG, 2026]
 
 <a id="paper-topocolor"></a>
 
